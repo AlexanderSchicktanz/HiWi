@@ -1,0 +1,2 @@
+#!/bin/bash
+ffplay /home/alex/Dokumente/Semester_1/GDS/Manim/media/videos/$1/480p15/$2.mp4
